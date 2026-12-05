@@ -33,36 +33,21 @@ export const profile = {
   ],
   "work": [
     {
-      "key": "atatus-ai",
-      "name": "Atatus AI",
-      "url": "https://www.atatus.com/product/ai-sre-observability/",
+      "key": "atatus",
+      "name": "Atatus",
+      "url": "https://www.atatus.com/",
       "host": "atatus.com",
       "img": "atatus-ai",
-      "cat": "AI assistant · agents",
+      "cat": "Observability · full-time",
       "kind": "live",
-      "desc": "The AI inside an observability product: a page-aware assistant, AI dashboards from one sentence, and an agent harness on LangGraph.",
+      "desc": "Full-time at Atatus, an observability platform. I build Atatus AI (a page-aware assistant and an agent harness on LangGraph) and the Atatus MCP Server: 60+ tools that let AI agents read traces, logs and metrics.",
       "tags": [
-        "LLM agents",
-        "LangGraph",
-        "Python"
-      ],
-      "ref": "atai"
-    },
-    {
-      "key": "atatus-mcp",
-      "name": "Atatus MCP Server",
-      "url": "https://www.atatus.com/product/mcp-server/",
-      "host": "atatus.com",
-      "img": "atatus-mcp",
-      "cat": "AI tooling",
-      "kind": "live",
-      "desc": "60+ tools that let AI agents like Claude read traces, logs, metrics and Kubernetes data. Live-tested on every product.",
-      "tags": [
+        "AI agents",
         "MCP",
-        "TypeScript",
+        "LangGraph",
         "ClickHouse"
       ],
-      "ref": "mcp"
+      "ref": "atatus"
     },
     {
       "key": "kelu",
@@ -147,19 +132,35 @@ export const profile = {
     },
     {
       "key": "lowerplane",
-      "name": "LowerPlane & TruePrivacy",
+      "name": "LowerPlane",
       "url": "https://lowerplane.com/",
       "host": "lowerplane.com",
       "img": "lowerplane",
-      "cat": "Security & compliance SaaS",
+      "cat": "Compliance automation SaaS",
       "kind": "live",
-      "desc": "Compliance automation for ISO 27001, SOC 2 and GDPR, plus privacy, vendor-risk and certificate products.",
+      "desc": "Audit-ready in 30 days across SOC 2, ISO 27001, HIPAA, GDPR, PCI-DSS and DPDP, with evidence collected automatically from 300+ integrations.",
       "tags": [
         "Multi-tenant SaaS",
         "Dashboards",
         "APIs"
       ],
       "ref": "lp"
+    },
+    {
+      "key": "trueprivacy",
+      "name": "TruePrivacy",
+      "url": "https://www.trueprivacy.in/",
+      "host": "trueprivacy.in",
+      "img": "trueprivacy",
+      "cat": "Privacy compliance SaaS · India",
+      "kind": "live",
+      "desc": "DPDP Act compliance for Indian companies: data discovery, consent and notices in 22 languages, rights requests and breach response, each mapped to the Act.",
+      "tags": [
+        "DPDP Act",
+        "Consent",
+        "Data discovery"
+      ],
+      "ref": "tp"
     },
     {
       "key": "websites",
@@ -179,13 +180,9 @@ export const profile = {
     }
   ],
   "pj": {
-    "atai": [
-      "Atatus AI",
-      "https://www.atatus.com/product/ai-sre-observability/"
-    ],
-    "mcp": [
-      "Atatus MCP Server",
-      "https://www.atatus.com/product/mcp-server/"
+    "atatus": [
+      "Atatus",
+      "https://www.atatus.com/"
     ],
     "kelu": [
       "Kelu",
@@ -208,8 +205,12 @@ export const profile = {
       ""
     ],
     "lp": [
-      "LowerPlane & TruePrivacy",
+      "LowerPlane",
       "https://lowerplane.com/"
+    ],
+    "tp": [
+      "TruePrivacy",
+      "https://www.trueprivacy.in/"
     ],
     "atw": [
       "atatus.com",
@@ -237,7 +238,7 @@ export const profile = {
           "name": "AI agents",
           "used": [
             [
-              "atai",
+              "atatus",
               "A page-aware assistant and an agent harness on LangGraph."
             ],
             [
@@ -251,7 +252,7 @@ export const profile = {
           "name": "MCP servers",
           "used": [
             [
-              "mcp",
+              "atatus",
               "60+ tools that let AI agents query live Atatus data."
             ]
           ]
@@ -275,7 +276,7 @@ export const profile = {
           "name": "LLM apps",
           "used": [
             [
-              "atai",
+              "atatus",
               "Type one sentence, get a dashboard. One model plans, another builds the widgets."
             ],
             [
@@ -299,7 +300,7 @@ export const profile = {
           "name": "AI search",
           "used": [
             [
-              "atai",
+              "atatus",
               "Ask in plain English and search your monitoring data."
             ]
           ]
@@ -358,7 +359,7 @@ export const profile = {
               "Compliance dashboards for ISO 27001, SOC 2, HIPAA and GDPR."
             ],
             [
-              "atai",
+              "atatus",
               "Dashboards the AI builds from one sentence."
             ]
           ]
@@ -411,7 +412,7 @@ export const profile = {
           "name": "Python",
           "used": [
             [
-              "atai",
+              "atatus",
               "The agent harness behind Atatus AI."
             ]
           ]
@@ -435,7 +436,7 @@ export const profile = {
           "name": "TypeScript",
           "used": [
             [
-              "mcp",
+              "atatus",
               "The MCP server and its 60+ tools."
             ]
           ]
@@ -480,7 +481,7 @@ export const profile = {
           "name": "ClickHouse",
           "used": [
             [
-              "mcp",
+              "atatus",
               "Fast queries over huge amounts of monitoring data."
             ]
           ]
