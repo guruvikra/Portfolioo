@@ -99,7 +99,7 @@ export const profile = {
     },
     {
       "key": "ozana",
-      "name": "Ozana AI Scribe",
+      "name": "Medical AI Scribe",
       "url": "",
       "host": "client app",
       "img": "ozana",
@@ -197,7 +197,7 @@ export const profile = {
       "https://counselnorth.com/"
     ],
     "oz": [
-      "Ozana AI Scribe",
+      "Medical AI Scribe",
       ""
     ],
     "hc": [
