@@ -165,18 +165,18 @@ export const profile = {
     {
       "key": "websites",
       "name": "Websites that move",
-      "url": "https://www.tigergate.dev/",
-      "host": "tigergate.dev",
-      "img": "tigergate",
+      "url": "https://namlabs.com/",
+      "host": "namlabs.com",
+      "img": "namlabs",
       "cat": "Design engineering",
       "kind": "live",
-      "desc": "atatus.com, NamLabs, TigerGate, TigerTrust and more. Fast product sites with smooth motion.",
+      "desc": "NamLabs: the whole website designed and built by me, end to end. Fast product sites with smooth scrolling and motion.",
       "tags": [
-        "Next.js",
         "Nuxt",
-        "GSAP"
+        "GSAP",
+        "Lenis"
       ],
-      "ref": "tg"
+      "ref": "nl"
     }
   ],
   "pj": {
@@ -219,10 +219,6 @@ export const profile = {
     "nl": [
       "NamLabs",
       "https://namlabs.com/"
-    ],
-    "tg": [
-      "TigerGate",
-      "https://www.tigergate.dev/"
     ],
     "site": [
       "This website",
@@ -379,8 +375,8 @@ export const profile = {
           "name": "GSAP motion",
           "used": [
             [
-              "tg",
-              "Product sites with smooth scroll and motion."
+              "nl",
+              "The NamLabs website: smooth scroll and motion."
             ],
             [
               "site",
